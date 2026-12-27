@@ -23,6 +23,12 @@ See [architecture.mmd](assets/diagrams/architecture.mmd). The app uses Python, p
 
 ![Analyst Skill Readiness Intelligence application](assets/screenshots/application.png)
 
+*Overview: synthetic learner controls, readiness metrics, and estimated skill mastery.*
+
+![Prerequisite pathway](assets/screenshots/02_analytical_workflow.png)
+
+*Prerequisite pathway: visualizes the generated learning sequence and skill dependencies.*
+
 Captured from the authorized local Streamlit preview. No production deployment is represented.
 
 ## Repository structure
