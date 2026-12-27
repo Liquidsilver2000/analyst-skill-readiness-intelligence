@@ -1,0 +1,7 @@
+flowchart LR
+  A[Seeded synthetic learner assessments] --> B[Prerequisite completion and skill features]
+  B --> C[Group holdout by learner]
+  C --> D[Scaled logistic mastery model]
+  D --> E[Per-topic synthetic mastery probabilities]
+  E --> F[Prerequisite-gated next-module selection]
+  F --> G[Learning pathway and downloadable analysis]
